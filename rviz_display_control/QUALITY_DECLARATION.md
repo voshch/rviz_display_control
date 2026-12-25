@@ -36,7 +36,7 @@ A formal confirmation of contributor origin (e.g. DCO) is not enforced. This is 
 A formal peer-review policy is not enforced (single maintainer). This is not required at Quality Level 3.
 
 ### Continuous Integration [2.iv]
-All pull requests are built and tested by GitHub Actions (`.github/workflows/ci.yaml`) on the `jazzy`, `kilted`, and `lyrical` distributions.
+All pull requests are built and tested by GitHub Actions (`.github/workflows/ci.yaml`) on the `lyrical` distribution. The `jazzy` and `kilted` distributions are tracked on the `jazzy` branch.
 
 ### Documentation Policy [2.v]
 Changes affecting the public API are reflected in the `README.md` and in the message field comments.
@@ -71,10 +71,10 @@ Copyright is held by `voshch`, stated in the appendix of [`LICENSE`](LICENSE).
 Quality Level 3 permits dependencies below Level 3. `rviz_common` and `rviz_default_plugins` do not publish Quality Declarations; this is disclosed rather than treated as a blocker.
 
 ### Direct Runtime non-ROS Dependencies [5.iii]
-- `qtbase5-dev` (Qt 5), a mature, widely used system dependency.
+- `qt6-base-dev` (Qt 6), a mature, widely used system dependency.
 
 ## Platform Support [6]
-`rviz_display_control` targets the Tier 1 platforms of its ROS distributions (Ubuntu 24.04 Noble), verified in CI for `jazzy`, `kilted`, and `lyrical`.
+`rviz_display_control` targets the Tier 1 platforms of its ROS distributions (Ubuntu 26.04 Resolute), verified in CI for `lyrical`.
 
 ## Security [7]
 

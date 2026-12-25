@@ -36,7 +36,7 @@ A formal confirmation of contributor origin (e.g. DCO) is not enforced. This is 
 A formal peer-review policy is not enforced (single maintainer). This is not required at Quality Level 3.
 
 ### Continuous Integration [2.iv]
-All pull requests are built and tested by GitHub Actions (`.github/workflows/ci.yaml`) on the `jazzy`, `kilted`, and `lyrical` distributions.
+All pull requests are built and tested by GitHub Actions (`.github/workflows/ci.yaml`) on the `lyrical` distribution. The `jazzy` and `kilted` distributions are tracked on the `jazzy` branch.
 
 ### Documentation Policy [2.v]
 Changes to the message definitions are reflected in the field comments and in the repository `README.md`.
@@ -67,7 +67,7 @@ Copyright is held by `voshch`, stated in the appendix of [`LICENSE`](LICENSE).
 All direct runtime dependencies are Quality Level 1.
 
 ## Platform Support [6]
-`rviz_display_control_msgs` targets the Tier 1 platforms of its ROS distributions (Ubuntu 24.04 Noble), verified in CI for `jazzy`, `kilted`, and `lyrical`.
+`rviz_display_control_msgs` targets the Tier 1 platforms of its ROS distributions (Ubuntu 26.04 Resolute), verified in CI for `lyrical`.
 
 ## Security [7]
 

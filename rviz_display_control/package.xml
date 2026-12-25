@@ -12,8 +12,7 @@
   <buildtool_depend>ament_cmake</buildtool_depend>
   <buildtool_depend>ament_cmake_ros</buildtool_depend>
 
-  <depend condition="$ROS_DISTRO == 'rolling' or $ROS_DISTRO == 'lyrical'">qt6-base-dev</depend>
-  <depend condition="$ROS_DISTRO != 'rolling' and $ROS_DISTRO != 'lyrical'">qtbase5-dev</depend>
+  <depend>qt6-base-dev</depend>
   <depend>rclcpp</depend>
   <depend>rviz_common</depend>
   <depend>pluginlib</depend>
